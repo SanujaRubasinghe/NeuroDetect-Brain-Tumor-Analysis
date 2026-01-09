@@ -1,0 +1,18 @@
+# Models and Checkpoints
+*.pth
+*.pt
+*.ckpt
+.ipynb_checkpoints/
+lightning_logs/
+
+# Datasets
+braTClassify/
+braTSegment/
+*.zip
+
+# System and IDE
+.gradio/
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
